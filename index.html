@@ -216,13 +216,21 @@
     <p class="cat-nota">Tamanho 7x7, fofinhos por dentro 😋</p>
     <div id="brownies"></div>
 
+    <div class="cat-wrap"><div class="cat">🍧 Sacolé Gourmet</div></div>
+    <p class="cat-nota">Geladinhos cremosos pra refrescar o dia ✨</p>
+    <div id="sacoles"></div>
+
+    <div class="cat-wrap"><div class="cat">🥤 Copos da Felicidade</div></div>
+    <p class="cat-nota">Pura felicidade em cada colherada ✨</p>
+    <div id="copos"></div>
+
+    <div class="cat-wrap"><div class="cat">🎂 Tortas Recheadas</div></div>
+    <p class="cat-nota">Rende 15 fatias • perfeita pra comemorar 🎉</p>
+    <div id="tortas"></div>
+
     <div class="cat-wrap"><div class="cat">🍫 Recheados</div></div>
     <p class="cat-nota">7x7 com recheio generoso 🤤</p>
     <div id="recheados"></div>
-
-    <div class="cat-wrap"><div class="cat">🍮 Brigadeirões</div></div>
-    <p class="cat-nota">Cremosos e irresistíveis 💛</p>
-    <div id="brigadeiroes"></div>
 
     <div class="cat-wrap"><div class="cat">🍫 Brigadeiros</div></div>
     <p class="cat-nota">📦 Sob encomenda • vendidos por cento (100 unidades) • escolha o sabor ao pedir 💗</p>
@@ -232,14 +240,6 @@
       <div class="bloco reveal"><h4>✨ Gourmet</h4><div class="sub">R$ 129,90 o cento</div><ul id="brig-sabores-gourmet"></ul></div>
     </div>
     <div class="aviso-bolo">📦 Os brigadeiros são feitos sob encomenda. 💖 Personalizados: valor a combinar pelo WhatsApp!</div>
-
-    <div class="cat-wrap"><div class="cat">🥤 Copos da Felicidade</div></div>
-    <p class="cat-nota">Pura felicidade em cada colherada ✨</p>
-    <div id="copos"></div>
-
-    <div class="cat-wrap"><div class="cat">🎂 Tortas Recheadas</div></div>
-    <p class="cat-nota">Rende 15 fatias • perfeita pra comemorar 🎉</p>
-    <div id="tortas"></div>
 
     <div class="cat-wrap"><div class="cat">🎂 Bolos</div></div>
     <p class="cat-nota">Sob encomenda • escolha tamanho, massa e até 2 recheios 🎉</p>
@@ -456,11 +456,11 @@
     }
 
     render("brownies", "brownies", data.brownies);
-    render("recheados", "recheados", data.recheados);
-    render("brigadeiroes", "brigadeiroes", data.brigadeiroes);
-    render("brigadeiros-cento", "brigadeiros-cento", data.brigadeirosCento);
+    render("sacoles", "sacoles", data.sacoles);
     render("copos", "copos", data.copos);
     render("tortas", "tortas", data.tortas);
+    render("recheados", "recheados", data.recheados);
+    render("brigadeiros-cento", "brigadeiros-cento", data.brigadeirosCento);
 
     renderLista("brig-sabores-trad", data.brigadeirosSaboresTrad);
     renderLista("brig-sabores-gourmet", data.brigadeirosSaboresGourmet);
