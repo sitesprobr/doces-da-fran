@@ -3,16 +3,17 @@ var data = {
     ["Brownie Simples", "7x7", 12, "Captura%20de%20tela%202026-11-30%20165816.png"],
     ["Brownie Duplo Simples", "7x7", 19.90, "Captura%20de%20tela%202026-11-30%20165816.png"]
   ],
+  sacoles: [
+    ["Maracujá Trufado", "", 8],
+    ["Frutas Vermelhas", "", 8],
+    ["Pudim", "", 8],
+    ["Ninho com Nutella", "", 9.50]
+  ],
   recheados: [
     ["Brownie Recheado de Ninho", "7x7", 17.90, "Captura%20de%20tela%202026-11-30%20165809.png"],
     ["Brownie Recheado de Brigadeiro Tradicional", "7x7", 17.90],
     ["Brownie Recheado de Ninho com Nutella", "7x7", 20.90],
     ["Brownie Recheado Casadinho", "7x7", 17.90]
-  ],
-  brigadeiroes: [
-    ["Brigadeirão de Ninho com Nutella", "", 17.99, "Captura%20de%20tela%202026-11-30%20165832.png"],
-    ["Brigadeirão Tradicional", "", 15, "Captura%20de%20tela%202026-11-30%20165827.png"],
-    ["Brigadeirão de Ninho com Uva Verde", "", 17.99]
   ],
   brigadeirosCento: [
     ["Cento de Brigadeiro Tradicional", "100 unidades • escolha o sabor", 99.90],
